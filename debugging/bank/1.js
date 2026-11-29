@@ -3,7 +3,7 @@ This function should check to see if the given number is equal to
 the number 5. This function isn't working correctly can you see why this is the case?
 And fix this code!
 */
-
+/*
 function isValueFive(n) {
     if (n === "5") {
      return true
@@ -12,5 +12,14 @@ function isValueFive(n) {
     return false
 }
 
-isValueFive(5)
+isValueFive(5) */
 
+function isValueFive(n) {
+    if (n === 5) { //  `n` has to be number, and get retun true.
+     return true
+    }
+
+    return false
+}
+
+isValueFive(5)
